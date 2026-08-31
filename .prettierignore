@@ -1,0 +1,6 @@
+.output/
+.vinxi/
+coverage/
+node_modules/
+package-lock.json
+UNDERSTANDING.md
