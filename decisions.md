@@ -56,3 +56,13 @@ This log records architectural and product decisions made while implementing the
 - ESLint, Prettier, unit tests, and a production build are first-class scripts.
 - Tests target deterministic generation, parameter parsing, response semantics, and PNG dimensions;
   visuals are additionally inspected from rendered fixtures before delivery.
+
+## 2026-09-01 — The root route is a public explorer, not an administration surface
+
+- Iris remains entirely unauthenticated. The root SolidJS route demonstrates the two public image
+  contracts, lets developers preview identifiers and hierarchy levels, and provides copyable URLs.
+- Do not add upload, account, or persistence controls: those would exceed Iris's role as a public
+  provider. Interactive state stays local to the browser and generated images continue to come from
+  the production endpoints themselves.
+- Use semantic controls, visible focus treatment, live copy feedback, meaningful image alternatives,
+  and reduced-motion support as the accessibility baseline.
