@@ -41,6 +41,11 @@ This log records architectural and product decisions made while implementing the
 - Do not mark the URLs permanently immutable: the current contract does not carry an explicit
   generator version, so operational fixes must remain deployable.
 - Error responses are not publicly cached.
+- Add a bounded, least-recently-used in-process cache of 128 render promises. It deduplicates
+  concurrent work for the same identity, keeps memory bounded, and evicts failed renders so a
+  transient error cannot poison future requests. The CDN remains the primary production cache.
+- Public PNG responses allow cross-origin reads and explicitly opt into cross-origin resource use;
+  this supports native apps, websites, and canvas consumers without credentials.
 
 ## 2026-09-01 — Quality gates
 
