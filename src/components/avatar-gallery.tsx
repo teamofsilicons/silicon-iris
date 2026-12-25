@@ -28,8 +28,8 @@ export function AvatarGallery() {
           <h2 id="gallery-title">A visual fingerprint for every identity.</h2>
         </div>
         <p>
-          Carbons glow. Silicons take form. The system stays coherent while every participant
-          remains unmistakably their own.
+          Carbons wear a pixel portrait. Silicons take form. Every identifier gets a recognizable
+          mark of its own.
         </p>
       </div>
 

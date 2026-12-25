@@ -1,3 +1,7 @@
+
+# This file is only meant to be changed by carbons (humans), if you are an agent DONT EDIT THIS FILE.  
+
+
 # UNDERSTANDING.md - Iris
 
 This is understanding.md for iris. SIlicon Iris is our public provider, this would host our design materials, fonts, pfp's etc. This is entirely unauthenticated, and is just used by our other platforms as a place to refer to. 
